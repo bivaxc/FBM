@@ -20,10 +20,10 @@
  */
 
 // EA defines.
-#define ea_name "EA31337 Libre"
+#define ea_name "FBM Robot"
 #define ea_version "2.000"
-#define ea_desc "Forex trading robot"
-#define ea_link "https://github.com/EA31337/EA31337-Libre"
+#define ea_desc "MT5 trading robot based on EA31337 Libre; FBM strategy integration pending"
+#define ea_link "https://github.com/bivaxc/FBM"
 #define ea_author "kenorb"
 #define ea_copy "Copyright 2016-2023, EA31337 Ltd"
 
