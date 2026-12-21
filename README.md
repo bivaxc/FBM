@@ -1,4 +1,4 @@
-# EA31337 Libre
+# FBM Robot
 
 [![Release][gh-release-image]][gh-release-link]
 [![License][license-image]][license-link]
@@ -10,11 +10,11 @@
 
 ## Introduction
 
-EA31337 Libre is free and open-source multi-strategy Forex trading robot written in MQL.
+FBM Robot is a renamed fork of the EA31337 Libre multi-strategy trading engine, written in MQL and configured for MetaTrader 5. The original EA31337 Libre framework and strategy code remain credited to their original authors.
 
 ## About the project
 
-The project aims to deliver simple implementation of
+The underlying project aims to deliver a simple implementation of
 [EA31337 framework][gh-ea31337-classes] and [EA31337 strategies][gh-ea31337-strats].
 
 The source code is compatible with MQL4 and MQL5
@@ -25,6 +25,8 @@ and can run on MetaTrader 4 and 5.
 You can freely use this project for education or research purposes.
 However, **this project is not suitable for the real trading**
 without relevant knowledge.
+
+**Development status:** This rename changes the product branding only. The FBM floor-bounce strategy, automatic floor/ceiling detection, Telegram integration and the custom risk/session controls have not yet been implemented in this source tree. They must be developed and tested before this can be treated as the FBM strategy robot.
 
 For more advanced implementation,
 please follow alternative [EA31337][gh-ea31337] project.
@@ -69,7 +71,7 @@ For simplified version, please read <https://tldrlegal.com/license/gnu-general-p
 
 ## Terms of Use
 
-By using EA31337 Libre, you understand and agree that we (company and author)
+By using FBM Robot, a modified fork of EA31337 Libre, you understand and agree that the original authors
 are not be liable or responsible for any loss or damage due to any reason.
 Although every attempt has been made to assure accuracy,
 we do not give any express or implied warranty as to its accuracy.
@@ -80,7 +82,7 @@ and that you are solely responsible for the outcomes of your decisions.
 We accept no liability whatsoever for any direct or consequential loss arising from the use of this product.
 You understand and agree that past results are not necessarily indicative of future performance.
 
-Use of EA31337 Libre trading robot serves as your acknowledgement and representation that you have read and understand
+Use of FBM Robot serves as your acknowledgement and representation that you have read and understand
 these TERMS OF USE and that you agree to be bound by such Terms of Use ("License Agreement").
 
 ### Copyright information

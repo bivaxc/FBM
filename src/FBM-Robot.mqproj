@@ -2,9 +2,9 @@
   "platform"    :"mt5",
   "program_type":"expert",
   "copyright"   :"Copyright 2016-2023, EA31337 Ltd",
-  "link"        :"https:\/\/github.com\/EA31337\/EA31337-Libre",
+  "link"        :"https:\/\/github.com\/bivaxc\/FBM",
   "version"     :"2.000",
-  "description" :"Forex trading robot",
+  "description" :"FBM Robot, based on the EA31337 Libre engine",
   "optimize"    :"0",
   "fpzerocheck" :"1",
   "tester_no_cache":"0",
@@ -15,7 +15,7 @@
   "files":
   [
     {
-      "path":"EA31337-Libre.mq5",
+      "path":"FBM-Robot.mq5",
       "compile":true,
       "relative_to_project":true
     },

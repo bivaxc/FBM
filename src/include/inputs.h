@@ -1,5 +1,5 @@
 //+------------------------------------------------------------------+
-//|                              EA31337 Libre - Forex trading robot |
+//|                              FBM Robot - MT5 trading robot based on EA31337 Libre |
 //|                                 Copyright 2016-2023, EA31337 Ltd |
 //|                                       https://github.com/EA31337 |
 //+------------------------------------------------------------------+
@@ -23,7 +23,7 @@
 //| Inputs.
 //+------------------------------------------------------------------+
 input string __EA_Params__ =
-    ">> " + ea_name + " v" + ea_version + " build " + (string)(int)__DATETIME__ + " <<";  // >>> EA31337 Libre <<<
+    ">> " + ea_name + " v" + ea_version + " build " + (string)(int)__DATETIME__ + " <<";  // >>> FBM Robot <<<
 #ifdef __MQL4__
 input static string __EA_Strategy__ = "-- Trading strategy --";  // >>> TRADING STRATEGY <<<
 #else
