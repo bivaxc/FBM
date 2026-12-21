@@ -10,12 +10,16 @@
 
 ## Introduction
 
-FBM Robot is a renamed fork of the EA31337 Libre multi-strategy trading engine, written in MQL and configured for MetaTrader 5. The original EA31337 Libre framework and strategy code remain credited to their original authors.
+FBM Robot is a renamed fork of the EA31337 Libre multi-strategy trading
+engine, written in MQL and configured for MetaTrader 5. The original
+EA31337 Libre framework and strategy code remain credited to their
+original authors.
 
 ## About the project
 
 The underlying project aims to deliver a simple implementation of
-[EA31337 framework][gh-ea31337-classes] and [EA31337 strategies][gh-ea31337-strats].
+[EA31337 framework][gh-ea31337-classes] and
+[EA31337 strategies][gh-ea31337-strats].
 
 The source code is compatible with MQL4 and MQL5
 and can run on MetaTrader 4 and 5.
@@ -26,7 +30,11 @@ You can freely use this project for education or research purposes.
 However, **this project is not suitable for the real trading**
 without relevant knowledge.
 
-**Development status:** This rename changes the product branding only. The FBM floor-bounce strategy, automatic floor/ceiling detection, Telegram integration and the custom risk/session controls have not yet been implemented in this source tree. They must be developed and tested before this can be treated as the FBM strategy robot.
+**Development status:** This rename changes the product branding only.
+The FBM floor-bounce strategy, automatic floor/ceiling detection,
+Telegram integration and the custom risk/session controls have not yet
+been implemented in this source tree. They must be developed and tested
+before this can be treated as the FBM strategy robot.
 
 For more advanced implementation,
 please follow alternative [EA31337][gh-ea31337] project.
