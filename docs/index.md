@@ -1,11 +1,12 @@
-# EA31337 Libre
+# FBM Robot
 
 ## About the project
 
-EA31337 Libre is free and open-source
-multi-strategy Forex trading robot written in MQL.
+FBM Robot is a renamed fork of the EA31337 Libre multi-strategy trading engine, written in MQL. The original framework and strategy code remain credited to their authors.
 
-The project aims to deliver a simple implementation of
+The current rename changes branding only. FBM-specific floor-bounce trading logic is not yet implemented.
+
+The underlying project aims to deliver a simple implementation of
 [EA31337 Framework][ghp-ea-framework] and [EA31337 Strategies][ghp-ea-strats].
 
 ## Features
