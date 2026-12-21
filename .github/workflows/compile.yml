@@ -14,7 +14,6 @@ on:
       - '*dev*'
     paths:
       - 'src/**'
-      - '.github/workflows/compile.yml'
   push:
     branches:
       - 'master'
