@@ -1,0 +1,79 @@
+{
+  "profile_name": "FBM Robot Initial Backtest Universe",
+  "schema_version": 1,
+  "platform": "MetaTrader 5",
+  "strategy": "Floor Bounce Method",
+  "default_watchlist": [
+    {
+      "symbol": "EURUSD",
+      "asset_class": "forex_major",
+      "broker_symbol_override": null,
+      "enabled": true
+    },
+    {
+      "symbol": "GBPUSD",
+      "asset_class": "forex_major",
+      "broker_symbol_override": null,
+      "enabled": true
+    },
+    {
+      "symbol": "XAUUSD",
+      "asset_class": "metal",
+      "broker_symbol_override": null,
+      "enabled": true
+    },
+    {
+      "symbol": "USOIL",
+      "asset_class": "energy",
+      "broker_symbol_override": null,
+      "enabled": true
+    },
+    {
+      "symbol": "UKOIL",
+      "asset_class": "energy",
+      "broker_symbol_override": null,
+      "enabled": true
+    }
+  ],
+  "timeframes": {
+    "trend": "H1",
+    "entry_confirmation": "M15"
+  },
+  "strategy_parameters": {
+    "minimum_reward_to_risk": 1.5,
+    "risk_percent_per_trade": 1.0,
+    "maximum_losing_trades_per_day": 2,
+    "entry_confirmation": "completed_directional_m15_close_outside_retested_zone",
+    "use_only_closed_candles": true,
+    "avoid_unconfirmed_or_repainting_swings": true
+  },
+  "execution": {
+    "default_mode": "signal_only",
+    "available_modes": ["signal_only", "automated"],
+    "allow_multiple_symbols": true,
+    "maximum_one_open_position_per_symbol": true,
+    "sessions": {
+      "configurable": true,
+      "timezone_reference": "broker_server_time",
+      "enabled_sessions": []
+    }
+  },
+  "broker_adaptation": {
+    "resolve_exact_symbol_names_from_broker": true,
+    "allow_symbol_suffix_and_prefix_mapping": true,
+    "read_tick_size_tick_value_contract_size_volume_steps_and_trading_sessions_from_mt5": true,
+    "use_historical_bid_ask_or_real_ticks_when_available": true,
+    "include_spread_commission_and_slippage": true,
+    "do_not_assume_identical_contract_specifications_across_symbols": true
+  },
+  "backtest_requirements": {
+    "test_each_symbol_individually": true,
+    "test_combined_watchlist": true,
+    "separate_results_by_symbol": true,
+    "report_expectancy_profit_factor_max_drawdown_trade_count_win_rate_and_execution_costs": true,
+    "test_trending_ranging_and_high_volatility_periods": true,
+    "out_of_sample_validation_required": true
+  },
+  "status": "configuration_baseline_only",
+  "implementation_note": "This file records the agreed initial watchlist and test settings. The current EA31337-derived source does not yet implement the FBM strategy engine or consume this configuration. Do not interpret this file as evidence that backtests have run."
+}
