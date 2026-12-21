@@ -12,16 +12,15 @@ on:
     branches:
       - 'master'
       - '*dev*'
-    paths-ignore:
-      - '*.md'
-      - '.git*'
+    paths:
+      - 'src/**'
   push:
     branches:
       - 'master'
       - '*dev*'
-    paths-ignore:
-      - '*.md'
-      - '.git*'
+    paths:
+      - 'src/**'
+      - '.github/workflows/compile.yml'
   workflow_call:
     inputs:
       artifact_prefix:
@@ -48,15 +47,6 @@ jobs:
         with:
           name: src
           path: src
-  mt4:
-    name: Installs platform (4)
-    uses: EA31337/EA-Tester/.github/workflows/platform-linux.yml@dev
-    with:
-      artifact_name: ${{ inputs.artifact_prefix || 'mt' }}4
-      artifact_overwrite: true
-      skip_cleanup: true
-      version: 4
-
   mt5:
     name: Installs platform (5)
     uses: EA31337/EA-Tester/.github/workflows/platform-linux.yml@dev
@@ -71,7 +61,7 @@ jobs:
       run:
         shell: powershell
     name: Compile EA
-    needs: [checkout, mt4, mt5]
+    needs: [checkout, mt5]
     runs-on: windows-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -90,7 +80,7 @@ jobs:
         uses: fx31337/mql-compile-action@master
         with:
           mt-path: .${{ env.ARTIFACT_PREFIX }}${{ matrix.version }}
-          path: src\EA31337-Libre.mq${{ matrix.version }}
+          path: src\FBM-Robot.mq5
           verbose: true
       - name: List compiled files
         run: '(Get-ChildItem -Recurse -Path . -Include *.ex[45]).fullname'
@@ -98,11 +88,11 @@ jobs:
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: EA-Libre.ex${{ matrix.version }}
+          name: FBM-Robot.ex5
           path: src/*.ex?
     strategy:
       matrix:
-        version: [4, 5]
+        version: [5]
     timeout-minutes: 30
 
   cleanup:
